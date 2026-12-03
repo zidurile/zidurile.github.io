@@ -1,7 +1,6 @@
 ---
-title: 文章列表
+title: 文章归档
+listing: true
 ---
 
-# 文章列表
-
-- [我的第一篇文章](/posts/first-post)
+<PostArchive />
